@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Module containing a type-annotated function to compute the floor of a float."""
+"""Module for a type-annotated floor function."""
 
 import math
 
